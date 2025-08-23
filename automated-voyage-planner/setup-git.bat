@@ -1,0 +1,76 @@
+@echo off
+echo ========================================
+echo Automated Voyage Planner - Git Setup
+echo ========================================
+echo.
+
+REM Check if Git is installed
+git --version >nul 2>&1
+if %errorlevel% neq 0 (
+    echo ERROR: Git is not installed or not in PATH
+    echo Please install Git from: https://git-scm.com/download/win
+    echo Then run this script again.
+    pause
+    exit /b 1
+)
+
+echo Git is installed. Proceeding with repository setup...
+echo.
+
+REM Initialize Git repository
+echo Initializing Git repository...
+git init
+if %errorlevel% neq 0 (
+    echo ERROR: Failed to initialize Git repository
+    pause
+    exit /b 1
+)
+
+REM Add all files
+echo Adding files to repository...
+git add .
+if %errorlevel% neq 0 (
+    echo ERROR: Failed to add files to repository
+    pause
+    exit /b 1
+)
+
+REM Create initial commit
+echo Creating initial commit...
+git commit -m "Initial commit: Automated Voyage Planner project structure
+
+- Flask backend with AI/ML models and services
+- React frontend with Material-UI components
+- Jupyter notebooks for data exploration and model training
+- Docker Compose configuration
+- Comprehensive documentation and setup guides"
+if %errorlevel% neq 0 (
+    echo ERROR: Failed to create initial commit
+    pause
+    exit /b 1
+)
+
+echo.
+echo ========================================
+echo Git repository initialized successfully!
+echo ========================================
+echo.
+echo Next steps:
+echo 1. Create a new repository on GitHub:
+echo    - Go to https://github.com
+echo    - Click '+' and select 'New repository'
+echo    - Name: automated-voyage-planner
+echo    - Description: AI-powered maritime voyage planning and optimization system
+echo    - Choose Public or Private
+echo    - DO NOT initialize with README, .gitignore, or license
+echo.
+echo 2. Add the remote repository:
+echo    git remote add origin https://github.com/YOUR_USERNAME/automated-voyage-planner.git
+echo.
+echo 3. Push to GitHub:
+echo    git branch -M main
+echo    git push -u origin main
+echo.
+echo For detailed instructions, see GITHUB_SETUP.md
+echo.
+pause
