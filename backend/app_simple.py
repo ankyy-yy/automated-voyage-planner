@@ -6,7 +6,12 @@ from datetime import datetime
 import random
 
 app = Flask(__name__)
-CORS(app)
+# Configure CORS for production deployment
+CORS(app, origins=[
+    "http://localhost:3000",
+    "https://your-frontend-domain.vercel.app",
+    "https://your-frontend-domain.netlify.app"
+], supports_credentials=True)
 
 @app.route('/api/health', methods=['GET'])
 def health_check():
