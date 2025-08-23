@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚢 Automated Voyage Planner
 
 An AI-powered maritime voyage planning and optimization system with a beautiful, modern interface.
@@ -137,3 +138,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 ⭐ **Star this repository if you found it helpful!**
+=======
+# automated-voyage-planner
+AI-powered maritime voyage planning and optimization system
+>>>>>>> f281c12759fa5cb4469488161ab86020c4bcbd62
